@@ -4,7 +4,7 @@ title: "CLAUDE.md가 제대로 작동하는지 확인하는 5단계 테스트 �
 date: 2026-10-26 22:07:00 +0900
 sitemap:
   changefreq: weekly
-image: technology-27.png
+image: technology-27.jpg
 author: GyuMyung
 tags: technology
 comments: true
